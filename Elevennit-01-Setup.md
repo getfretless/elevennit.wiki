@@ -28,7 +28,7 @@ You need to re-navigate to the current directory in order for RVM to use the Rub
 $ cd .
 ```
 
-Now we'll edit `config/database.yml`. Thanks the the `-d postgresql` switch on our `rails` command when initializing the project, it will be almost exactly as we need it already. We just need to remove the `user` line.
+Now we'll edit `config/database.yml`. Thanks to the `-d postgresql` switch on our `rails` command when initializing the project, it will be almost exactly as we need it already. We just need to remove the `user` line.
 
 Once you've done that, it's time to create the database.
 
